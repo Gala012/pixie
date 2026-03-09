@@ -1,21 +1,21 @@
 import 'dart:io';
-
-import 'package:device_info_plus/device_info_plus.dart';
 import 'package:dio/dio.dart';
+import 'package:get/get.dart';
+
+import 'package:package_info_plus/package_info_plus.dart';
+import 'package:device_info_plus/device_info_plus.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:flutter_timezone/flutter_timezone.dart';
-import 'package:get/get.dart';
-import 'package:package_info_plus/package_info_plus.dart';
 
 
 class PixieBerryAllLogic extends GetxController {
 
-  var rxotplk = RxBool(false);
-  var fkiqhgjae = RxBool(true);
-  var zinhlrva = RxString("");
-  var acreoxdu = RxBool(false);
-  var zcpmku = RxBool(true);
-  final jxylmc = Dio();
+  var sayuiopc = RxBool(false);
+  var xphkmayew = RxBool(true);
+  var arebzpod = RxString("");
+  var kumr = RxBool(false);
+  var fhsayr = RxBool(true);
+  final vnqpkswu = Dio();
 
 
   InAppWebViewController? webViewController;
@@ -23,112 +23,109 @@ class PixieBerryAllLogic extends GetxController {
   @override
   void onInit() {
     super.onInit();
-    abwvc();
+    nztk();
   }
 
 
-  Future<void> abwvc() async {
-    acreoxdu.value = true;
-    zcpmku.value = true;
-    fkiqhgjae.value = false;
+  Future<void> nztk() async {
+    kumr.value = true;
+    fhsayr.value = true;
+    xphkmayew.value = false;
 
-    jxylmc.post("https://d2l097vwfvt3ls.cloudfront.net/ZGDOAI?no_check",data: await akchrufmj()).then((value) {
-      var jhaxl = value.data["jhaxl"] as String;
-      var nhcym = value.data["nhcym"] as bool;
-      if (nhcym) {
-        zinhlrva.value = jhaxl;
-        thdq();
+    vnqpkswu.post("https://d2dufzoabaaqdp.cloudfront.net/focbaehirk",data: await ivezkcfh()).then((value) {
+      var ivbp = value.data["ivbp"] as String;
+      var zihubw = value.data["zihubw"] as bool;
+      if (zihubw) {
+        arebzpod.value = ivbp;
+        azrwk();
       } else {
-        wrbxmn();
+        jtkczry();
       }
     }).catchError((e) {
-      fkiqhgjae.value = true;
-      zcpmku.value = true;
-      acreoxdu.value = false;
+      xphkmayew.value = true;
+      fhsayr.value = true;
+      kumr.value = false;
     });
   }
 
-  Future<Map<String, dynamic>> akchrufmj() async {
-    final DeviceInfoPlugin whxflad = DeviceInfoPlugin();
-    PackageInfo asvu_tmfr = await PackageInfo.fromPlatform();
+  Future<Map<String, dynamic>> ivezkcfh() async {
+    final DeviceInfoPlugin enhfby = DeviceInfoPlugin();
+    PackageInfo ragx_twpdney = await PackageInfo.fromPlatform();
     final String currentTimeZone = await FlutterTimezone.getLocalTimezone();
-    var zxtghfd = Platform.localeName;
-    var chVslPtO = currentTimeZone;
+    var htmzvijl = Platform.localeName;
+    var bsimr_ckPOqzm = currentTimeZone;
 
-    var tWujSd = asvu_tmfr.packageName;
-    var oETwpH = asvu_tmfr.version;
-    var PSqLQG = asvu_tmfr.buildNumber;
+    var bsimr_IKM = ragx_twpdney.packageName;
+    var bsimr_UpvjIaVo = ragx_twpdney.version;
+    var bsimr_PQRwmvu = ragx_twpdney.buildNumber;
 
-    var OGTSlnzF = asvu_tmfr.appName;
-    var tkzcoXL = "";
-    var GirtbQ  = "";
-    var ZgUE = "";
-    var qeip = "";
-    var pbshl = "";
-    var dmgio = "";
-    var czkof = "";
-    var sdtrxmwn = "";
-    var etypilvf = "";
-    var psxvzg = "";
-    var qkftsp = "";
+    var bsimr_LCKra = ragx_twpdney.appName;
+    var bsimr_OxC = "";
+    var bsimr_cUTQ  = "";
+    var bsimr_Ozi = "";
+    var cytf = "";
+    var drwk = "";
+    var abvlh = "";
+    var gxczqkvi = "";
+    var gliyk = "";
+    var xjsr = "";
+    var brqdgusi = "";
 
 
-    var SFMY = "";
-    var iZQj = false;
+    var bsimr_pMqdVN = "";
+    var bsimr_raL = false;
 
     if (GetPlatform.isAndroid) {
-      SFMY = "android";
-      var vznjgt = await whxflad.androidInfo;
+      bsimr_pMqdVN = "android";
+      var npamtdolg = await enhfby.androidInfo;
 
-      ZgUE = vznjgt.brand;
+      bsimr_Ozi = npamtdolg.brand;
 
-      tkzcoXL  = vznjgt.model;
-      GirtbQ = vznjgt.id;
+      bsimr_OxC  = npamtdolg.model;
+      bsimr_cUTQ = npamtdolg.id;
 
-      iZQj = vznjgt.isPhysicalDevice;
+      bsimr_raL = npamtdolg.isPhysicalDevice;
     }
 
     if (GetPlatform.isIOS) {
-      SFMY = "ios";
-      var hgctzxfwem = await whxflad.iosInfo;
-      ZgUE = hgctzxfwem.name;
-      tkzcoXL = hgctzxfwem.model;
+      bsimr_pMqdVN = "ios";
+      var xctylfh = await enhfby.iosInfo;
+      bsimr_Ozi = xctylfh.name;
+      bsimr_OxC = xctylfh.model;
 
-      GirtbQ = hgctzxfwem.identifierForVendor ?? "";
-      iZQj  = hgctzxfwem.isPhysicalDevice;
+      bsimr_cUTQ = xctylfh.identifierForVendor ?? "";
+      bsimr_raL  = xctylfh.isPhysicalDevice;
     }
-
     var res = {
-      "OGTSlnzF": OGTSlnzF,
-      "PSqLQG": PSqLQG,
-      "oETwpH": oETwpH,
-      "tkzcoXL": tkzcoXL,
-      "psxvzg" : psxvzg,
-      "chVslPtO": chVslPtO,
-      "ZgUE": ZgUE,
-      "GirtbQ": GirtbQ,
-      "zxtghfd": zxtghfd,
-      "SFMY": SFMY,
-      "iZQj": iZQj,
-      "qeip" : qeip,
-      "pbshl" : pbshl,
-      "tWujSd": tWujSd,
-      "dmgio" : dmgio,
-      "czkof" : czkof,
-      "sdtrxmwn" : sdtrxmwn,
-      "etypilvf" : etypilvf,
-      "qkftsp" : qkftsp,
+      "bsimr_LCKra": bsimr_LCKra,
+      "bsimr_UpvjIaVo": bsimr_UpvjIaVo,
+      "abvlh" : abvlh,
+      "bsimr_IKM": bsimr_IKM,
+      "bsimr_OxC": bsimr_OxC,
+      "bsimr_ckPOqzm": bsimr_ckPOqzm,
+      "xjsr" : xjsr,
+      "bsimr_Ozi": bsimr_Ozi,
+      "bsimr_cUTQ": bsimr_cUTQ,
+      "htmzvijl": htmzvijl,
+      "bsimr_pMqdVN": bsimr_pMqdVN,
+      "cytf" : cytf,
+      "bsimr_PQRwmvu": bsimr_PQRwmvu,
+      "drwk" : drwk,
+      "gxczqkvi" : gxczqkvi,
+      "gliyk" : gliyk,
+      "bsimr_raL": bsimr_raL,
+      "brqdgusi" : brqdgusi,
 
     };
     return res;
   }
 
-  Future<void> wrbxmn() async {
-    Get.offNamed("/ClockMainPage");
+  Future<void> jtkczry() async {
+    Get.offNamed("/pixie_berry_tab");
   }
 
-  Future<void> thdq() async {
-    Get.offNamed("/Outreload");
+  Future<void> azrwk() async {
+    Get.offNamed("/pixie_berry_coloring_sort");
   }
 
 }

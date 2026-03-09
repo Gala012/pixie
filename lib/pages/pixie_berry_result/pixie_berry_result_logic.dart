@@ -49,13 +49,16 @@ class PBResultLogic extends GetxController {
         return;
       }
       final box = Get.context?.findRenderObject() as RenderBox?;
-      await Share.shareFiles(
-        [filePath],
-        subject: imageName,
-        text: 'Check out my artwork!',
-        sharePositionOrigin: box != null
-            ? box.localToGlobal(Offset.zero) & box.size
-            : null,
+      await SharePlus.instance.share(
+        ShareParams(
+          files: [XFile(filePath)],
+          subject: imageName,
+          text: 'Check out my artwork!',
+          sharePositionOrigin: box != null
+              ? box.localToGlobal(Offset.zero) & box.size
+              : null,
+        )
+
       );
       Future.delayed(const Duration(seconds: 5), () {
         if (file.existsSync()) {

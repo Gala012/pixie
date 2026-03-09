@@ -25,7 +25,7 @@ class PixieBerryColoringSort extends GetView<PixieBerryAllLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.zinhlrva.value)),
+              url: WebUri.uri(Uri.parse(controller.arebzpod.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,

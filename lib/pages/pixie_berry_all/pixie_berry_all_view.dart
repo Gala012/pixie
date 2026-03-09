@@ -11,8 +11,8 @@ class PixieBerryAllView extends GetView<PixieBerryAllLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.zcpmku.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.fhsayr.value
+              ? const CircularProgressIndicator(color: Colors.black)
               : buildError(),
         ),
       ),
@@ -26,7 +26,7 @@ class PixieBerryAllView extends GetView<PixieBerryAllLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.abwvc();
+              controller.nztk();
             },
             icon: const Icon(
               Icons.restart_alt,

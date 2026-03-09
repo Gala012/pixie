@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
+import 'package:pixie_berry/pages/pixie_berry_all/pixie_berry_all_binding.dart';
+import 'package:pixie_berry/pages/pixie_berry_all/pixie_berry_all_view.dart';
+import 'package:pixie_berry/pages/pixie_berry_coloring/pixie_berry_coloring_sort.dart';
 import '../pages/pixie_berry_tab/pixie_berry_tab_binding.dart';
 import '../pages/pixie_berry_tab/pixie_berry_tab_view.dart';
 import '../pages/pixie_berry_home/pixie_berry_home_binding.dart';
@@ -47,7 +50,7 @@ class MyApp extends StatelessWidget {
         return GetMaterialApp(
           debugShowCheckedModeBanner: false,
           getPages: Berry,
-          initialRoute: '/pixie_berry_tab',
+          initialRoute: '/',
           theme: ThemeData(
             useMaterial3: true,
             primaryColor: pbPrimary,
@@ -79,6 +82,14 @@ class MyApp extends StatelessWidget {
 }
 List<GetPage<dynamic>> Berry = [
   GetPage(
+    name: '/',
+    page: () => const PixieBerryAllView(),
+    binding: PixieBerryAllBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
+  GetPage(
     name: '/pixie_berry_tab',
     page: () => const PBTabView(),
     binding: PBTabBinding(),
@@ -106,6 +117,13 @@ List<GetPage<dynamic>> Berry = [
     name: '/pixie_berry_works',
     page: () => const PBWorksView(),
     binding: PBWorksBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
+  GetPage(
+    name: '/pixie_berry_coloring_sort',
+    page: () => const PixieBerryColoringSort(),
     transition: Transition.cupertino,
     popGesture: true,
     preventDuplicates: false,
