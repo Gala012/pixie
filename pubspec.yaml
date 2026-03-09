@@ -1,0 +1,133 @@
+name: pixie_berry
+description: 'PixieBerry - Pixel Art Coloring App'
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_screenutil: ^5.9.3
+  get: ^4.6.6
+  styled_widget: ^0.4.1
+  fluttertoast: ^8.2.5
+  intl: ^0.19.0
+  flutter_switch: ^0.3.2
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  path_provider: ^2.1.1
+  share_plus: ^7.2.1
+  image_gallery_saver_plus: ^4.0.1
+  flutter_inappwebview: ^6.1.5
+  dio: ^5.4.3+1
+  flutter_timezone: ^3.0.0
+  package_info_plus: ^8.1.0
+  device_info_plus: ^10.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+
+  # flutter pub run flutter_launcher_icons:main
+flutter_launcher_icons:
+  image_path: "assets/121.png"
+  android: true
+  ios: true
+  web:
+    generate: true
+    image_path: "assets/121.png"
+    background_color: "#FFFFFF"
+    theme_color: "#FFFFFF"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/pixie_data/index.json
+    # Simple Category (9 images)
+    - assets/pixie_data/images/simple/butterfly/
+    - assets/pixie_data/images/simple/diamond/
+    - assets/pixie_data/images/simple/flower/
+    - assets/pixie_data/images/simple/heart/
+    - assets/pixie_data/images/simple/moon/
+    - assets/pixie_data/images/simple/mushroom/
+    - assets/pixie_data/images/simple/smiley/
+    - assets/pixie_data/images/simple/star/
+    - assets/pixie_data/images/simple/tree/
+    # Custom Category (6 images - Blind Box)
+    - assets/pixie_data/images/custom/bear/
+    - assets/pixie_data/images/custom/children/
+    - assets/pixie_data/images/custom/cut_out/
+    - assets/pixie_data/images/custom/guitar/
+    - assets/pixie_data/images/custom/musician/
+    - assets/pixie_data/images/custom/sailboat/
+    # Anime Category (5 images)
+    - assets/pixie_data/images/anime/anime1/
+    - assets/pixie_data/images/anime/anime2/
+    - assets/pixie_data/images/anime/gundam/
+    - assets/pixie_data/images/anime/pokemon/
+    - assets/pixie_data/images/anime/woman/
+    # Animal Category (21 images)
+    - assets/pixie_data/images/animal/bear/
+    - assets/pixie_data/images/animal/bee/
+    - assets/pixie_data/images/animal/bunny1/
+    - assets/pixie_data/images/animal/bunny2/
+    - assets/pixie_data/images/animal/cartoon_animals/
+    - assets/pixie_data/images/animal/cat1/
+    - assets/pixie_data/images/animal/cat2/
+    - assets/pixie_data/images/animal/cat3/
+    - assets/pixie_data/images/animal/cat5/
+    - assets/pixie_data/images/animal/dog/
+    - assets/pixie_data/images/animal/elephant1/
+    - assets/pixie_data/images/animal/elephant2/
+    - assets/pixie_data/images/animal/elephant3/
+    - assets/pixie_data/images/animal/lamb/
+    - assets/pixie_data/images/animal/mouse/
+    - assets/pixie_data/images/animal/narwhal/
+    - assets/pixie_data/images/animal/owl/
+    - assets/pixie_data/images/animal/panda/
+    - assets/pixie_data/images/animal/puppy/
+    - assets/pixie_data/images/animal/sloth/
+    - assets/pixie_data/images/animal/unicorn/
+    # Birthday Category (6 images)
+    - assets/pixie_data/images/birthday/birthday1/
+    - assets/pixie_data/images/birthday/birthday2/
+    - assets/pixie_data/images/birthday/birthday3/
+    - assets/pixie_data/images/birthday/cake1/
+    - assets/pixie_data/images/birthday/cake2/
+    - assets/pixie_data/images/birthday/pie/
+    # Christmas Category (8 images)
+    - assets/pixie_data/images/christmas/christmas1/
+    - assets/pixie_data/images/christmas/christmas2/
+    - assets/pixie_data/images/christmas/christmas_balls/
+    - assets/pixie_data/images/christmas/christmas_tree/
+    - assets/pixie_data/images/christmas/reindeer1/
+    - assets/pixie_data/images/christmas/reindeer2/
+    - assets/pixie_data/images/christmas/snowman1/
+    - assets/pixie_data/images/christmas/snowman2/
+    # Food Category (10 images)
+    - assets/pixie_data/images/food/avocado/
+    - assets/pixie_data/images/food/bubble_tea/
+    - assets/pixie_data/images/food/cherry/
+    - assets/pixie_data/images/food/fruit/
+    - assets/pixie_data/images/food/grapes/
+    - assets/pixie_data/images/food/hamburger/
+    - assets/pixie_data/images/food/lemon/
+    - assets/pixie_data/images/food/popcorn/
+    - assets/pixie_data/images/food/strawberry/
+    - assets/pixie_data/images/food/vegetables/
+    # Love Category (2 images)
+    - assets/pixie_data/images/love/heart1/
+    - assets/pixie_data/images/love/heart2/
+    - assets/pixie_data/images/custom/children/
+    - assets/pixie_data/images/custom/cut_out/
+    - assets/pixie_data/images/custom/guitar/
+    - assets/pixie_data/images/custom/musician/
+    - assets/pixie_data/images/custom/sailboat/

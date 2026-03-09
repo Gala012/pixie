@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "totalImages": 63,
+  "categories": ["animal", "anime", "birthday", "christmas", "food", "love", "simple"],
+  "images": [
+    {
+      "id": "simple/heart",
+      "name": "Heart",
+      "category": "simple",
+      "width": 14,
+      "height": 11,
+      "colorCount": 3,
+      "totalCells": 94
+    },
+    {
+      "id": "simple/diamond",
+      "name": "Diamond",
+      "category": "simple",
+      "width": 12,
+      "height": 11,
+      "colorCount": 4,
+      "totalCells": 72
+    },
+    {
+      "id": "simple/star",
+      "name": "Star",
+      "category": "simple",
+      "width": 15,
+      "height": 15,
+      "colorCount": 3,
+      "totalCells": 50
+    },
+    {
+      "id": "simple/mushroom",
+      "name": "Mushroom",
+      "category": "simple",
+      "width": 12,
+      "height": 11,
+      "colorCount": 5,
+      "totalCells": 96
+    },
+    {
+      "id": "simple/butterfly",
+      "name": "Butterfly",
+      "category": "simple",
+      "width": 16,
+      "height": 9,
+      "colorCount": 5,
+      "totalCells": 84
+    },
+    {
+      "id": "simple/flower",
+      "name": "Flower",
+      "category": "simple",
+      "width": 12,
+      "height": 12,
+      "colorCount": 5,
+      "totalCells": 57
+    },
+    {
+      "id": "simple/tree",
+      "name": "Christmas Tree",
+      "category": "simple",
+      "width": 14,
+      "height": 11,
+      "colorCount": 5,
+      "totalCells": 72
+    },
+    {
+      "id": "simple/moon",
+      "name": "Moon",
+      "category": "simple",
+      "width": 12,
+      "height": 9,
+      "colorCount": 3,
+      "totalCells": 53
+    },
+    {
+      "id": "simple/smiley",
+      "name": "Smiley Face",
+      "category": "simple",
+      "width": 12,
+      "height": 12,
+      "colorCount": 4,
+      "totalCells": 120
+    },
+    {
+      "id": "anime/anime1",
+      "name": "Anime1",
+      "category": "anime",
+      "width": 112,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 6811
+    },
+    {
+      "id": "anime/anime2",
+      "name": "Anime2",
+      "category": "anime",
+      "width": 79,
+      "height": 150,
+      "colorCount": 1,
+      "totalCells": 5401
+    },
+    {
+      "id": "food/avocado",
+      "name": "Avocado",
+      "category": "food",
+      "width": 150,
+      "height": 150,
+      "colorCount": 15,
+      "totalCells": 10480
+    },
+    {
+      "id": "animal/bear",
+      "name": "Bear",
+      "category": "animal",
+      "width": 150,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 12575
+    },
+    {
+      "id": "animal/bee",
+      "name": "Bee",
+      "category": "animal",
+      "width": 150,
+      "height": 140,
+      "colorCount": 13,
+      "totalCells": 4325
+    },
+    {
+      "id": "birthday/birthday1",
+      "name": "Birthday1",
+      "category": "birthday",
+      "width": 110,
+      "height": 150,
+      "colorCount": 12,
+      "totalCells": 10454
+    },
+    {
+      "id": "birthday/birthday2",
+      "name": "Birthday2",
+      "category": "birthday",
+      "width": 112,
+      "height": 150,
+      "colorCount": 13,
+      "totalCells": 8227
+    },
+    {
+      "id": "birthday/birthday3",
+      "name": "Birthday3",
+      "category": "birthday",
+      "width": 150,
+      "height": 141,
+      "colorCount": 12,
+      "totalCells": 11847
+    },
+    {
+      "id": "food/bubble_tea",
+      "name": "Bubble Tea",
+      "category": "food",
+      "width": 150,
+      "height": 150,
+      "colorCount": 13,
+      "totalCells": 6754
+    },
+    {
+      "id": "animal/bunny1",
+      "name": "Bunny1",
+      "category": "animal",
+      "width": 150,
+      "height": 150,
+      "colorCount": 7,
+      "totalCells": 1812
+    },
+    {
+      "id": "animal/bunny2",
+      "name": "Bunny2",
+      "category": "animal",
+      "width": 109,
+      "height": 150,
+      "colorCount": 10,
+      "totalCells": 6832
+    },
+    {
+      "id": "birthday/cake1",
+      "name": "Cake1",
+      "category": "birthday",
+      "width": 150,
+      "height": 139,
+      "colorCount": 15,
+      "totalCells": 14083
+    },
+    {
+      "id": "birthday/cake2",
+      "name": "Cake2",
+      "category": "birthday",
+      "width": 150,
+      "height": 140,
+      "colorCount": 12,
+      "totalCells": 11052
+    },
+    {
+      "id": "animal/cartoon_animals",
+      "name": "Cartoon Animals",
+      "category": "animal",
+      "width": 125,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 6567
+    },
+    {
+      "id": "animal/cat1",
+      "name": "Cat1",
+      "category": "animal",
+      "width": 150,
+      "height": 106,
+      "colorCount": 14,
+      "totalCells": 6781
+    },
+    {
+      "id": "animal/cat2",
+      "name": "Cat2",
+      "category": "animal",
+      "width": 132,
+      "height": 150,
+      "colorCount": 15,
+      "totalCells": 12032
+    },
+    {
+      "id": "animal/cat3",
+      "name": "Cat3",
+      "category": "animal",
+      "width": 150,
+      "height": 126,
+      "colorCount": 8,
+      "totalCells": 3647
+    },
+    {
+      "id": "animal/cat5",
+      "name": "Cat5",
+      "category": "animal",
+      "width": 150,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 7406
+    },
+    {
+      "id": "food/cherry",
+      "name": "Cherry",
+      "category": "food",
+      "width": 108,
+      "height": 150,
+      "colorCount": 15,
+      "totalCells": 9654
+    },
+    {
+      "id": "christmas/christmas1",
+      "name": "Christmas1",
+      "category": "christmas",
+      "width": 123,
+      "height": 150,
+      "colorCount": 11,
+      "totalCells": 5416
+    },
+    {
+      "id": "christmas/christmas2",
+      "name": "Christmas2",
+      "category": "christmas",
+      "width": 150,
+      "height": 139,
+      "colorCount": 13,
+      "totalCells": 8204
+    },
+    {
+      "id": "christmas/christmas_balls",
+      "name": "Christmas Balls",
+      "category": "christmas",
+      "width": 150,
+      "height": 140,
+      "colorCount": 13,
+      "totalCells": 3877
+    },
+    {
+      "id": "christmas/christmas_tree",
+      "name": "Christmas Tree",
+      "category": "christmas",
+      "width": 150,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 4615
+    },
+    {
+      "id": "animal/dog",
+      "name": "Dog",
+      "category": "animal",
+      "width": 109,
+      "height": 150,
+      "colorCount": 15,
+      "totalCells": 7772
+    },
+    {
+      "id": "animal/elephant1",
+      "name": "Elephant1",
+      "category": "animal",
+      "width": 150,
+      "height": 125,
+      "colorCount": 13,
+      "totalCells": 9999
+    },
+    {
+      "id": "animal/elephant2",
+      "name": "Elephant2",
+      "category": "animal",
+      "width": 150,
+      "height": 115,
+      "colorCount": 13,
+      "totalCells": 12379
+    },
+    {
+      "id": "animal/elephant3",
+      "name": "Elephant3",
+      "category": "animal",
+      "width": 150,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 8973
+    },
+    {
+      "id": "food/fruit",
+      "name": "Fruit",
+      "category": "food",
+      "width": 150,
+      "height": 139,
+      "colorCount": 10,
+      "totalCells": 9655
+    },
+    {
+      "id": "food/grapes",
+      "name": "Grapes",
+      "category": "food",
+      "width": 150,
+      "height": 150,
+      "colorCount": 15,
+      "totalCells": 7487
+    },
+    {
+      "id": "anime/gundam",
+      "name": "Gundam",
+      "category": "anime",
+      "width": 150,
+      "height": 142,
+      "colorCount": 14,
+      "totalCells": 8887
+    },
+    {
+      "id": "food/hamburger",
+      "name": "Hamburger",
+      "category": "food",
+      "width": 150,
+      "height": 130,
+      "colorCount": 15,
+      "totalCells": 14544
+    },
+    {
+      "id": "love/heart1",
+      "name": "Heart1",
+      "category": "love",
+      "width": 150,
+      "height": 140,
+      "colorCount": 14,
+      "totalCells": 12722
+    },
+    {
+      "id": "love/heart2",
+      "name": "Heart2",
+      "category": "love",
+      "width": 150,
+      "height": 126,
+      "colorCount": 12,
+      "totalCells": 9855
+    },
+    {
+      "id": "animal/lamb",
+      "name": "Lamb",
+      "category": "animal",
+      "width": 139,
+      "height": 150,
+      "colorCount": 9,
+      "totalCells": 6563
+    },
+    {
+      "id": "food/lemon",
+      "name": "Lemon",
+      "category": "food",
+      "width": 75,
+      "height": 150,
+      "colorCount": 13,
+      "totalCells": 6937
+    },
+    {
+      "id": "animal/mouse",
+      "name": "Mouse",
+      "category": "animal",
+      "width": 145,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 11176
+    },
+    {
+      "id": "animal/narwhal",
+      "name": "Narwhal",
+      "category": "animal",
+      "width": 150,
+      "height": 150,
+      "colorCount": 15,
+      "totalCells": 10680
+    },
+    {
+      "id": "animal/owl",
+      "name": "Owl",
+      "category": "animal",
+      "width": 150,
+      "height": 121,
+      "colorCount": 15,
+      "totalCells": 11535
+    },
+    {
+      "id": "animal/panda",
+      "name": "Panda",
+      "category": "animal",
+      "width": 145,
+      "height": 150,
+      "colorCount": 11,
+      "totalCells": 7086
+    },
+    {
+      "id": "birthday/pie",
+      "name": "Pie",
+      "category": "birthday",
+      "width": 150,
+      "height": 150,
+      "colorCount": 13,
+      "totalCells": 6434
+    },
+    {
+      "id": "anime/pokemon",
+      "name": "Pokemon",
+      "category": "anime",
+      "width": 150,
+      "height": 150,
+      "colorCount": 15,
+      "totalCells": 5316
+    },
+    {
+      "id": "food/popcorn",
+      "name": "Popcorn",
+      "category": "food",
+      "width": 150,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 9084
+    },
+    {
+      "id": "animal/puppy",
+      "name": "Puppy",
+      "category": "animal",
+      "width": 150,
+      "height": 130,
+      "colorCount": 15,
+      "totalCells": 7079
+    },
+    {
+      "id": "christmas/reindeer1",
+      "name": "Reindeer1",
+      "category": "christmas",
+      "width": 150,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 17722
+    },
+    {
+      "id": "christmas/reindeer2",
+      "name": "Reindeer2",
+      "category": "christmas",
+      "width": 95,
+      "height": 150,
+      "colorCount": 15,
+      "totalCells": 5868
+    },
+    {
+      "id": "animal/sloth",
+      "name": "Sloth",
+      "category": "animal",
+      "width": 150,
+      "height": 132,
+      "colorCount": 15,
+      "totalCells": 8897
+    },
+    {
+      "id": "christmas/snowman1",
+      "name": "Snowman1",
+      "category": "christmas",
+      "width": 98,
+      "height": 150,
+      "colorCount": 10,
+      "totalCells": 4676
+    },
+    {
+      "id": "christmas/snowman2",
+      "name": "Snowman2",
+      "category": "christmas",
+      "width": 99,
+      "height": 150,
+      "colorCount": 12,
+      "totalCells": 5631
+    },
+    {
+      "id": "food/strawberry",
+      "name": "Strawberry",
+      "category": "food",
+      "width": 121,
+      "height": 150,
+      "colorCount": 15,
+      "totalCells": 13221
+    },
+    {
+      "id": "animal/unicorn",
+      "name": "Unicorn",
+      "category": "animal",
+      "width": 150,
+      "height": 150,
+      "colorCount": 12,
+      "totalCells": 3981
+    },
+    {
+      "id": "food/vegetables",
+      "name": "Vegetables",
+      "category": "food",
+      "width": 150,
+      "height": 85,
+      "colorCount": 15,
+      "totalCells": 4969
+    },
+    {
+      "id": "anime/woman",
+      "name": "Woman",
+      "category": "anime",
+      "width": 106,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 6610
+    },
+    {
+      "id": "custom/children",
+      "name": "Children",
+      "category": "custom",
+      "width": 150,
+      "height": 100,
+      "colorCount": 14,
+      "totalCells": 5987
+    },
+    {
+      "id": "custom/cut_out",
+      "name": "Cut Out",
+      "category": "custom",
+      "width": 150,
+      "height": 142,
+      "colorCount": 15,
+      "totalCells": 16982
+    },
+    {
+      "id": "custom/guitar",
+      "name": "Guitar",
+      "category": "custom",
+      "width": 121,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 5273
+    },
+    {
+      "id": "custom/musician",
+      "name": "Musician",
+      "category": "custom",
+      "width": 150,
+      "height": 139,
+      "colorCount": 13,
+      "totalCells": 5855
+    },
+    {
+      "id": "custom/sailboat",
+      "name": "Sailboat",
+      "category": "custom",
+      "width": 114,
+      "height": 150,
+      "colorCount": 14,
+      "totalCells": 7952
+    },
+    {
+      "id": "custom/bear",
+      "name": "Bear Portrait",
+      "category": "custom",
+      "width": 150,
+      "height": 150,
+      "colorCount": 15,
+      "totalCells": 11543
+    }
+  ]
+}
